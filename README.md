@@ -56,6 +56,24 @@ Then open `http://<the machine's address>:3000`.
 Update with `docker compose pull && docker compose up -d`: fixes ship as new beta versions
 under the same `:beta` tag.
 
+## New in version 1
+
+- **Cutting**: cut a model into pieces joined by pegs, clips or dowels. The automatic cut
+  makes it fit your build plate, spreading the pieces over several plates if needed. Validate
+  the cut to move the pieces by hand.
+- **Changing a model**: text, logos and shapes in relief or engraved, mesh repair and
+  simplification, bases and magnet holes, parts taken from other models.
+- **Paint by layer**, and without an AMS, colour changes planned by height.
+- **Original / Modified** on a model's page: the changed version shows as it will print, in
+  pieces.
+- **Printing**: checks before printing, your spools and a print log.
+- **Library**: duplicates spotted, suggested tags, search by picture, ZIP, 7z and RAR
+  archives read without extracting them, rendering per material (PLA, silk, resin…) and a
+  viewer to embed on your site.
+- **Several accounts** with roles, share links, single sign-on (OIDC), API keys and a
+  command-line tool.
+- A **Give feedback** button in the app.
+
 ## What to try
 
 1. **Connect your collection.** Install, create your account, check in **Settings >
@@ -63,7 +81,9 @@ under the same `:beta` tag.
    grouped wrongly (merge two models, move a file); import a ZIP from Printables or MakerWorld.
 2. **Prepare a multi-colour print.** Open a model in the workshop, paint it with your
    filaments, save the colour scheme, choose your printer, send it to your slicer and print it.
-3. **Find it again a few days later**, and send it to the slicer again with the same scheme.
+3. **Cut a model too big** for your build plate with the automatic cut, then send it to the
+   slicer and put the pieces together.
+4. **Find it again a few days later**, and send it to the slicer again with the same scheme.
 
 ## Report a problem or an idea
 
@@ -73,7 +93,8 @@ the logs (`docker logs polydock`, or **File > Show the log** in the desktop app)
 English, both are fine.
 
 After a week of use, and again at the end, please fill in the
-[feedback form](https://tally.so/r/0VOEoN), about five minutes.
+[feedback form](https://tally.so/r/0VOEoN), about five minutes. It is also in the app:
+**Give feedback**, at the bottom of the menu.
 
 ## Known limitations
 
@@ -83,8 +104,6 @@ After a week of use, and again at the end, please fill in the
 - **STEP files** get a 3D view, a thumbnail and can be sent to the slicer, but cannot be
   painted yet. Files over 256 MB are only listed.
 - **S3 libraries** are read-only and rescanned every hour.
-- **One account** per installation.
-- **No cut, text or repair tools yet**: they come after the beta.
 - With the models folder mounted read-only (`:ro`, recommended), deleting in Polydock only
   hides files.
 
