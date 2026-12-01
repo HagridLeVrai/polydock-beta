@@ -93,6 +93,6 @@ After a week of use, and again at the end, please fill in the
 Polydock is source-available under the Business Source License 1.1, developed by a solo maintainer
 with the help of AI coding tools; its source code will be published at the public release. You can
 use it for free, including in a business; only reselling it or hosting it for other people is
-reserved. Each version becomes Apache 2.0 four years after its release. A paid
+reserved. Each version becomes AGPL v3 four years after its release. A paid
 hosted version may come later, for people who would rather not run a server. "Polydock" is a
 trademark of its maintainer.
