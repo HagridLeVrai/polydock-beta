@@ -96,6 +96,6 @@ Après une semaine d'utilisation, puis à la fin, remplis le
 Polydock est publié sous Business Source License 1.1 (code source ouvert à la lecture), développé
 par une seule personne avec l'aide d'outils d'IA ; son code source sera publié à la sortie publique.
 Tu peux l'utiliser gratuitement, y compris pour ton activité pro ; seuls la revente et l'hébergement
-pour d'autres personnes sont réservés. Chaque version passe sous Apache 2.0 quatre ans après sa sortie. Une version hébergée
+pour d'autres personnes sont réservés. Chaque version passe sous AGPL v3 quatre ans après sa sortie. Une version hébergée
 payante viendra peut-être, pour qui préfère ne pas gérer de serveur. « Polydock » est une
 marque de son auteur.
